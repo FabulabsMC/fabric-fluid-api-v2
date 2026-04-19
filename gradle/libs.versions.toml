@@ -1,0 +1,32 @@
+[versions]
+# The latest versions are available at https://lambdaurora.dev/tools/import_quilt.html
+# https://fabricmc.net/develop/ for fabric
+
+# Base
+minecraft = "26.1.2"
+fabric_loader = "0.19.2"
+
+# Utilities
+pig = "0.3.3"
+
+# Libraries
+fabric_api = "0.146.1+26.1.2"
+
+[libraries]
+# Base
+minecraft = { module = "com.mojang:minecraft", version.ref = "minecraft" }
+fabric_loader = { module = "net.fabricmc:fabric-loader", version.ref = "fabric_loader" }
+
+# Utilities
+pig = { module = "io.brachu:pig", version.ref = "pig" }
+
+# Libraries
+fabric_api = { module = "net.fabricmc.fabric-api:fabric-api", version.ref = "fabric_api" }
+
+# If you have multiple similar dependencies, you can declare a dependency bundle and reference it on the build script with "libs.bundles.example".
+[bundles]
+
+[plugins]
+fabric_loom = { id = "net.fabricmc.fabric-loom", version = "1.16-SNAPSHOT" }
+mod-publish = { id = "me.modmuss50.mod-publish-plugin", version = "1.1.+" }
+spotless = { id = "com.diffplug.spotless", version = "8.4.0" }

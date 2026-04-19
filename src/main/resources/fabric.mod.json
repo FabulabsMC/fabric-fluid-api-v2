@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "fabric-fluid-api-v2",
+	"version": "${version}",
+	"name": "Fabric Fluid API v2",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"FabulabsMC"
+	],
+	"contact": {
+		"homepage": "https://github.com/FabulabsMC",
+		"sources": "https://github.com/FabulabsMC/fabric-fluid-api-v2",
+		"issues": "https://github.com/FabulabsMC/fabric-fluid-api-v2/issues"
+	},
+	"license": "Apache-2.0",
+	"icon": "assets/fabric-fluid-api-v2/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.fabricmc.fabric.impl.fluid.FabricFluidAPIV2"
+		],
+		"client": [
+			"net.fabricmc.fabric.impl.client.fluid.FabricFluidAPIV2Client"
+		]
+	},
+	"mixins": [
+		"fabric-fluid-api-v2.mixins.json",
+		{
+			"config": "fabric-fluid-api-v2.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
